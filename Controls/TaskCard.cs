@@ -31,10 +31,11 @@ namespace TodolistApp.Controls
                 OnStatusChanged?.Invoke(this, TaskData);
             };
 
-            
+            btnEdit.Click += (s, e) => OnEditRequested?.Invoke(this, TaskData);
+
+            btnDelete.Click += (s, e) => OnDeleteRequested?.Invoke(this, TaskData);
         }
 
-        // Метод для заполнения карточки данными из БД
         public void BindData(TodoTask task)
         {
             TaskData = task;
@@ -46,7 +47,6 @@ namespace TodolistApp.Controls
             UpdateVisualState();
         }
 
-        // Метод для зачеркивания текста, если задача выполнена
         private void UpdateVisualState()
         {
             var style = TaskData.IsCompleted ? FontStyle.Strikeout : FontStyle.Regular;

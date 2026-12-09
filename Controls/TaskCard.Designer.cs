@@ -32,8 +32,8 @@
             lblTitle = new Label();
             lblDescription = new Label();
             lblDueDate = new Label();
-            button1 = new Button();
-            button2 = new Button();
+            btnEdit = new Button();
+            btnDelete = new Button();
             SuspendLayout();
             // 
             // chkCompleted
@@ -76,23 +76,23 @@
             lblDueDate.TabIndex = 3;
             lblDueDate.Text = "label3";
             // 
-            // button1
+            // btnEdit
             // 
-            button1.Location = new Point(317, 30);
-            button1.Name = "button1";
-            button1.Size = new Size(94, 29);
-            button1.TabIndex = 4;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
+            btnEdit.Location = new Point(317, 30);
+            btnEdit.Name = "btnEdit";
+            btnEdit.Size = new Size(94, 29);
+            btnEdit.TabIndex = 4;
+            btnEdit.Text = "изменить";
+            btnEdit.UseVisualStyleBackColor = true;
             // 
-            // button2
+            // btnDelete
             // 
-            button2.Location = new Point(436, 30);
-            button2.Name = "button2";
-            button2.Size = new Size(94, 29);
-            button2.TabIndex = 5;
-            button2.Text = "button2";
-            button2.UseVisualStyleBackColor = true;
+            btnDelete.Location = new Point(436, 30);
+            btnDelete.Name = "btnDelete";
+            btnDelete.Size = new Size(94, 29);
+            btnDelete.TabIndex = 5;
+            btnDelete.Text = "удалить";
+            btnDelete.UseVisualStyleBackColor = true;
             // 
             // TaskCard
             // 
@@ -100,15 +100,14 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             BorderStyle = BorderStyle.FixedSingle;
-            Controls.Add(button2);
-            Controls.Add(button1);
+            Controls.Add(btnDelete);
+            Controls.Add(btnEdit);
             Controls.Add(lblDueDate);
             Controls.Add(lblDescription);
             Controls.Add(lblTitle);
             Controls.Add(chkCompleted);
             Name = "TaskCard";
             Size = new Size(560, 95);
-           
             ResumeLayout(false);
             PerformLayout();
         }
@@ -119,7 +118,7 @@
         private Label lblTitle;
         private Label lblDescription;
         private Label lblDueDate;
-        private Button button1;
-        private Button button2;
+        private Button btnEdit;
+        private Button btnDelete;
     }
 }
